@@ -29,6 +29,7 @@
 ```bash
 pkg update
 pkg install pypy3
+pypy3 -m ensurepip
 pypy3 -m pip install tqdm PyYAML sortedcontainers
 ````
 
