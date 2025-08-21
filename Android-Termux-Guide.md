@@ -18,13 +18,36 @@
 
 ## 2. 安装 Python 与项目依赖
 
-打开 Termux，执行以下命令（必要时按回车确认）：
+在 Termux 中，可以安装 **PyPy（推荐）** 或 **CPython**，两者都是 Python 解释器。  
+若想在手机上进行批量模拟，建议优先选择性能表现更好的 **PyPy**。  
+
+---
+
+### 推荐方式：安装 PyPy
+
+在 Termux 中执行以下命令：
+```bash
+pkg update
+pkg install pypy3
+pypy3 -m pip install tqdm PyYAML sortedcontainers
+````
+
+说明：
+
+* `pypy3` 对应 Python 3 版本的 PyPy。打成 `pypy` 的话则会安装 Python 2 版本，无法运行模拟器。
+* 与 CPython 相比，PyPy 在大规模模拟时速度提升明显，同配置下可达到 CPython 的 2-3 倍速。
+
+---
+
+### 备用方式：安装 CPython
+
+如果你更倾向使用常规的 Python（CPython），可以执行以下命令：
+
 ```bash
 pkg update
 pkg install python
 pip install tqdm PyYAML
-````
-
+```
 ---
 
 ## 3. 挂载手机存储空间
@@ -61,7 +84,7 @@ downloads  music   shared
 > * Termux 中的 `downloads` 实际上是对手机存储根目录中 **`Download` 文件夹** 的符号链接。
 > * 你只需将文件解压到手机自带的 **`Download` 文件夹** 中（文件管理器可直接访问），无需在手机根目录单独创建 `downloads` 文件夹。
 
-> **本教程示例中将模拟器文件放置在 `downloads` 文件夹（即手机的 `Download` 文件夹）中。**
+> **本教程示例中将模拟器文件放置在 `downloads` 目录（即手机的 `Download` 文件夹）中。**
 
 ---
 
@@ -79,8 +102,10 @@ downloads  music   shared
 
 ```bash
 cd ~/storage/downloads/SukuShow-Deck-Miner
-python MainSingle.py
+pypy3 MainBatch.py
 ```
+* 如果安装的是普通的 CPython，运行时需要将 `pypy3` 改为 `python`
+* 例：`python MainBatch.py`
 
 ---
 
