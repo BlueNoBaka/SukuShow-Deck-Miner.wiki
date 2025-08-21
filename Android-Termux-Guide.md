@@ -92,7 +92,7 @@ downloads  music   shared
 
 1. 下载 [Release](https://github.com/BlueNoBaka/SukuShow-Deck-Miner/releases) 中的最新数据包，将 `SukuShow-Deck-Miner` 文件夹解压至 `Download` 文件夹。
 
-2. 下载最新的 [模拟器代码](https://github.com/BlueNoBaka/SukuShow-Deck-Miner/archive/refs/heads/main.zip)，解压并覆盖至 `Download/SukuShow-Deck-Miner` 文件夹。
+2. （可选）下载最新的 [模拟器代码](https://github.com/BlueNoBaka/SukuShow-Deck-Miner/archive/refs/heads/main.zip)，解压并覆盖至 `Download/SukuShow-Deck-Miner` 文件夹。
 
 ---
 
